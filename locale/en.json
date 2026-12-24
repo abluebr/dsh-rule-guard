@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent constraint toolkit",
+    "description": "Installed does not mean armed: add a rule in Settings → Agent constraint toolkit (or on this plugin's page) or configure ruleFiles, rulePrompt, includeSystemPrompt or includeUserPrompt. The rule manager supports rules scoped to a session, an Agent preset, or all sessions. It checks a model response's reasoning, visible text and proposed tool calls before release. A violation withholds the whole attempt, aborts the turn, raises that rule's weight and position in the judge's rule list, and queues a cited correction that asks for regeneration. Each check uses an extra judge model call (same route by default). Judge failure fails open. This is rule-table reweighting, not a change to model weights."
+  }
+}
