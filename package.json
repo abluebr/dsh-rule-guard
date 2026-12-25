@@ -3,6 +3,14 @@
   "version": "0.2.0",
   "description": "Checks agent reasoning, visible output and proposed tool calls against scoped rules, then aborts and asks for a cited regeneration.",
   "license": "MIT",
+  "homepage": "https://github.com/abluebr/dsh-rule-guard#readme",
+  "bugs": {
+    "url": "https://github.com/abluebr/dsh-rule-guard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abluebr/dsh-rule-guard.git"
+  },
   "author": "Agent Constraint Tool contributors",
   "keywords": [
     "dsh",
